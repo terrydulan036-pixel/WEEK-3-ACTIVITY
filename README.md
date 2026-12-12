@@ -1,7 +1,7 @@
 # IPT 2 Week 3 Lab: Mini User Directory from a Public API
 
-**Name:** [DALUSON, DAVE B.]  
-**Section:** [section A]  
+**Name:** [Dulan, Terry T.]  
+**Section:** [section B]  
 **Course:** Integrative Programming and Technologies 2
 
 ## Project description
